@@ -1,0 +1,23 @@
+# everything about a film stays on your computer: recordings, transcripts, choices
+/project/
+/project-*/
+/demo/project/
+/.venv/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+
+# never commit recordings by accident, wherever they are
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.mxf
+*.MXF
+*.wav
+*.WAV
+*.m4a
+*.mp3
+*.flac
+*.cube

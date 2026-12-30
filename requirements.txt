@@ -1,0 +1,5 @@
+# plus ffmpeg and ffprobe from the system
+numpy>=1.24
+scipy>=1.10
+faster-whisper>=1.1.1
+pyloudnorm>=0.1.1

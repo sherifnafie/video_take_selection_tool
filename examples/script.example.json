@@ -1,0 +1,54 @@
+{
+  "sections": [
+    {
+      "id": "a1",
+      "scene": "Opening",
+      "cam": true,
+      "place": "At the workbench",
+      "optional": false,
+      "lines": [
+        {
+          "id": "a1",
+          "t": "Our workshop has no heating.",
+          "cam": true,
+          "note": "Look out of the window first, then into the lens."
+        },
+        {
+          "id": "a2",
+          "t": "So last winter we built a stove from an old gas bottle.",
+          "old": "So last winter we took an old gas bottle and turned it into a stove.",
+          "cam": true
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "scene": "Opening",
+      "cam": false,
+      "place": null,
+      "optional": false,
+      "lines": [
+        {
+          "id": "a3",
+          "t": "It took four weekends and about thirty welding rods.",
+          "cam": false
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "scene": "The first fire",
+      "cam": "both",
+      "place": "In front of the stove",
+      "optional": true,
+      "lines": [
+        {
+          "id": "b1",
+          "t": "The first fire lasted two minutes.",
+          "cam": true,
+          "note": "Stay serious."
+        }
+      ]
+    }
+  ]
+}

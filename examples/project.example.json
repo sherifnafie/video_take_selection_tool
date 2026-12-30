@@ -1,0 +1,13 @@
+{
+  "title": "My film",
+  "language": "en",
+  "speakers": ["Alex", "Sam"],
+  "terms": ["names", "product names", "technical words that a transcript would get wrong"],
+  "spelling": {"takeoff": "take-off"},
+  "models": {"first": "small", "second": "distil-large-v3"},
+  "threads": 4,
+  "lut": null,
+  "preview": {"height": 720, "fps": 30},
+  "backup_dir": "~/Backups/takes",
+  "port": 8140
+}

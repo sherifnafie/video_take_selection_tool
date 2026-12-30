@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Takes</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/app/style.css">
+</head>
+<body class="waiting">
+
+<header>
+  <h1 id="title">Takes</h1>
+  <nav id="tabs">
+    <button data-v="judge">Judge</button>
+    <button data-v="record">To record</button>
+    <button data-v="raw">Recordings</button>
+  </nav>
+  <button id="film" class="quiet" title="Plays the best take of every section, one after the other">Play the film so far</button>
+  <button id="newgo" title="Goes to the next section with new takes" hidden></button>
+  <span id="sum"></span>
+  <span id="saved" role="status"></span>
+  <button id="keys" class="quiet">Keys <kbd>?</kbd></button>
+</header>
+
+<!-- shown as long as the pipeline has not made takes.json -->
+<main id="empty" hidden></main>
+
+<!-- sections on the left, player in the middle, takes on the right -->
+<main id="judge" hidden>
+  <aside id="secs" aria-label="Sections in film order"></aside>
+  <section id="mid">
+    <div id="head"></div>
+    <div id="stage">
+      <div id="vids"></div>
+      <div id="soundface"></div>
+      <div id="tag"></div>
+    </div>
+    <div id="wavebox">
+      <canvas id="wave" height="78"></canvas>
+      <i id="now"></i>
+      <i class="h" id="hin" title="Drag: start of the take"></i>
+      <i class="h" id="hout" title="Drag: end of the take"></i>
+    </div>
+    <div id="bar"></div>
+    <div id="words"></div>
+    <div id="more"></div>
+  </section>
+  <aside id="list" aria-label="Takes of this section"></aside>
+</main>
+
+<main id="record" hidden></main>
+<main id="raw" hidden></main>
+
+<dialog id="dlg"></dialog>
+<div id="toast" role="status"></div>
+
+<!-- plain scripts, no build step. They share one scope and are loaded in this order -->
+<script src="/app/state.js"></script>
+<script src="/app/words.js"></script>
+<script src="/app/player.js"></script>
+<script src="/app/wave.js"></script>
+<script src="/app/judge.js"></script>
+<script src="/app/actions.js"></script>
+<script src="/app/compare.js"></script>
+<script src="/app/film.js"></script>
+<script src="/app/record.js"></script>
+<script src="/app/recordings.js"></script>
+<script src="/app/main.js"></script>
+</body>
+</html>
